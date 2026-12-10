@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Randevu Formu | Nabız Poliklinik</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="ust">
+    <div class="kapsayici">
+      <a href="index.html" class="logo"><span>+</span>Nabız Poliklinik</a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Doktorlar</a></li>
+          <li><a href="doktor.html">Doktor Profili</a></li>
+          <li><a href="randevu.html" class="aktif">Randevu Al</a></li>
+          <li><a href="cizelge.html">Çizelge</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="sayfa-baslik">
+    <div class="kapsayici">
+      <h1>Randevu Formu</h1>
+      <p>Yıldızlı (*) alanlar zorunludur.</p>
+    </div>
+  </section>
+
+  <main class="kapsayici">
+    <div class="kutu yukari">
+      <!-- Hata veya başarı mesajı JavaScript ile buraya yazılır -->
+      <div id="mesaj"></div>
+
+      <form id="randevu-formu" novalidate>
+        <fieldset>
+          <legend>1. Kişisel Bilgiler</legend>
+          <div class="satir">
+            <div><label for="ad">Ad Soyad *</label><input type="text" id="ad" name="ad" placeholder="Örn. Ayşe Yılmaz"></div>
+            <div><label for="tc">T.C. Kimlik No *</label><input type="text" id="tc" name="tc" placeholder="11 haneli" maxlength="11"></div>
+          </div>
+          <div class="satir">
+            <div><label for="tel">Telefon *</label><input type="tel" id="tel" name="tel" placeholder="05XXXXXXXXX" maxlength="11"></div>
+            <div><label for="eposta">E-posta</label><input type="email" id="eposta" name="eposta" placeholder="ornek@mail.com"></div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>2. Randevu Bilgileri</legend>
+          <div class="satir">
+            <div>
+              <label for="doktor">Doktor *</label>
+              <!-- Seçenekler script.js ile doktor listesinden eklenir -->
+              <select id="doktor" name="doktor"><option value="">Doktor seçin</option></select>
+            </div>
+            <div><label for="tarih">Tarih *</label><input type="date" id="tarih" name="tarih"></div>
+          </div>
+          <label>Saat *</label>
+          <div class="saat-sec">
+            <input type="radio" id="s1" name="saat" value="09:00"><label for="s1">09:00</label>
+            <input type="radio" id="s2" name="saat" value="11:00"><label for="s2">11:00</label>
+            <input type="radio" id="s3" name="saat" value="14:00"><label for="s3">14:00</label>
+            <input type="radio" id="s4" name="saat" value="16:00"><label for="s4">16:00</label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>3. Şikayetiniz</legend>
+          <textarea name="sikayet" rows="3" placeholder="Kısaca anlatın..."></textarea>
+        </fieldset>
+
+        <label class="onay"><input type="checkbox" name="kvkk"> Kişisel verilerimin işlenmesini kabul ediyorum (KVKK). *</label>
+        <button type="submit" class="buton">Randevuyu Oluştur</button>
+      </form>
+    </div>
+  </main>
+
+  <footer>© 2026 Nabız Poliklinik — CEN227 Internet Programming</footer>
+  <script src="script.js"></script>
+</body>
+</html>

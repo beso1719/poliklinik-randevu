@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nöbet Çizelgesi | Nabız Poliklinik</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="ust">
+    <div class="kapsayici">
+      <a href="index.html" class="logo"><span>+</span>Nabız Poliklinik</a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Doktorlar</a></li>
+          <li><a href="doktor.html">Doktor Profili</a></li>
+          <li><a href="randevu.html">Randevu Al</a></li>
+          <li><a href="cizelge.html" class="aktif">Çizelge</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="sayfa-baslik">
+    <div class="kapsayici">
+      <h1>Nöbet / Çalışma Çizelgesi</h1>
+      <p>Haftalık program ve alınan randevular</p>
+    </div>
+  </section>
+
+  <main class="kapsayici">
+    <div class="kutu tablo-sarmal yukari">
+      <table>
+        <caption>Haftalık Nöbet Çizelgesi</caption>
+        <thead>
+          <tr><th>Doktor</th><th>Pzt</th><th>Sal</th><th>Çar</th><th>Per</th><th>Cum</th><th>Cmt</th><th>Paz</th></tr>
+        </thead>
+        <!-- Satırlar script.js ile doktor verisinden oluşturulur -->
+        <tbody id="nobet-tablosu"></tbody>
+        <tfoot>
+          <tr><td colspan="8">Poliklinik: 09:00 – 17:00 · Nöbet: 17:00 – 08:00</td></tr>
+        </tfoot>
+      </table>
+    </div>
+
+    <div class="kutu tablo-sarmal" style="margin-top: 24px">
+      <table>
+        <caption>Alınan Randevular</caption>
+        <thead>
+          <tr><th>#</th><th>Hasta</th><th>Doktor</th><th>Bölüm</th><th>Tarih</th><th>Saat</th></tr>
+        </thead>
+        <!-- Formdan kaydedilen randevular (localStorage) buraya gelir -->
+        <tbody id="randevu-tablosu"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer>© 2026 Nabız Poliklinik — CEN227 Internet Programming</footer>
+  <script src="script.js"></script>
+</body>
+</html>

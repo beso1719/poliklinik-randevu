@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bölümler ve Doktorlar | Nabız Poliklinik</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="ust">
+    <div class="kapsayici">
+      <a href="index.html" class="logo"><span>+</span>Nabız Poliklinik</a>
+      <nav>
+        <ul>
+          <li><a href="index.html" class="aktif">Doktorlar</a></li>
+          <li><a href="doktor.html">Doktor Profili</a></li>
+          <li><a href="randevu.html">Randevu Al</a></li>
+          <li><a href="cizelge.html">Çizelge</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="sayfa-baslik">
+    <div class="kapsayici">
+      <h1>Bölümler ve Doktorlar</h1>
+      <p>Bir doktor seçin, profilini inceleyin ve randevu alın.</p>
+    </div>
+  </section>
+
+  <main class="kapsayici">
+    <div class="kutu filtre yukari">
+      <input type="search" id="arama" placeholder="Doktor adı veya bölüm ara... (örn. Kardiyoloji)">
+    </div>
+    <!-- Doktor kartları script.js tarafından buraya eklenir -->
+    <div id="liste"></div>
+  </main>
+
+  <footer>© 2026 Nabız Poliklinik — CEN227 Internet Programming</footer>
+  <script src="script.js"></script>
+</body>
+</html>

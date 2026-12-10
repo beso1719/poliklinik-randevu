@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doktor Profili | Nabız Poliklinik</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="ust">
+    <div class="kapsayici">
+      <a href="index.html" class="logo"><span>+</span>Nabız Poliklinik</a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Doktorlar</a></li>
+          <li><a href="doktor.html" class="aktif">Doktor Profili</a></li>
+          <li><a href="randevu.html">Randevu Al</a></li>
+          <li><a href="cizelge.html">Çizelge</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="sayfa-baslik">
+    <div class="kapsayici">
+      <h1>Doktor Profili</h1>
+      <p id="yol"></p>
+    </div>
+  </section>
+
+  <!-- Boş alanlar, adresteki ?id= değerine göre script.js tarafından doldurulur -->
+  <main class="kapsayici">
+    <div id="profil" class="profil yukari">
+      <aside class="kutu profil-sol">
+        <div id="avatar" class="avatar"></div>
+        <h2 id="ad"></h2>
+        <p id="unvan"></p>
+        <ul id="bilgi" class="bilgi"></ul>
+        <a id="randevu-link" href="randevu.html" class="buton">Randevu Al</a>
+      </aside>
+
+      <div class="profil-sag">
+        <section class="kutu">
+          <h3>Hakkında</h3>
+          <p id="hakkinda"></p>
+        </section>
+        <section class="kutu">
+          <h3>Haftalık Çalışma Programı</h3>
+          <div id="saatler" class="saatler"></div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer>© 2026 Nabız Poliklinik — CEN227 Internet Programming</footer>
+  <script src="script.js"></script>
+</body>
+</html>
